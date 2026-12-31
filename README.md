@@ -52,4 +52,6 @@ Karar, döngü, dizi ve kendini çağıran fonksiyonlar desteklenir. Hatalı bir
 
 [MIT](LICENSE). Kaynak kod bu depoda paylaşılmaz. Programın kullandığı hazır parçaların lisansları [burada](UCUNCU-TARAF-LISANSLARI.txt).
 
+Flowora kişisel bilgi toplamaz: [gizlilik metni](GIZLILIK.md).
+
 Hata ya da önerin varsa [Issues](../../issues) bölümüne yaz.
